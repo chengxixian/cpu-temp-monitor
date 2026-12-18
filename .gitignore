@@ -1,0 +1,15 @@
+# 构建产物日志（exe 本身建议随仓库一起放，方便直接下载）
+dist/logs/
+
+# 编译中间文件
+*.pdb
+*.user
+*.suo
+.vs/
+obj/
+bin/
+
+# 系统垃圾
+Thumbs.db
+desktop.ini
+.DS_Store
